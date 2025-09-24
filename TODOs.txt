@@ -1,0 +1,4 @@
+3. Use some different Font
+5. use gradient background for meeting cards.
+6. Use Framer motion to animate Card and compoment loading.
+7. Use lucid react Icons 
